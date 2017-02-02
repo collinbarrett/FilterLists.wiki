@@ -3,7 +3,7 @@ Key:
  - ? : Optional
  - ( ) : Not Available/Not Supported
  
-| Property / Type | Global | Regional | Forked | Combo | Stale | Description |
+| | Global | Regional | Forked | Combo | Stale | Description |
 |---|---|---|---|---|---|---|
 | list | X | X | X | ? | X | The name of the list as stated by the list maintainer(s) in title case. |
 | lang | | X | ? | | ? | The comma-separated list of ISO 639-1 codes targeted by the list. |
