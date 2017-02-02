@@ -1,4 +1,3 @@
-# Properties by List Type
 Key:
  - X : Required
  - ? : Optional
