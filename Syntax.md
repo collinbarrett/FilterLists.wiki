@@ -1,7 +1,7 @@
 # [Syntax.json](https://github.com/collinbarrett/FilterLists/blob/master/data/Syntax.json)
 
 Syntax
-: A named set of rules that govern the format of a FilterList
+: A named set of rules that govern the format of a [FilterList](https://github.com/collinbarrett/FilterLists/wiki/Syntax)
 
 | Property        | Description          | Required | Sorted By |
 |-----------------|----------------------|----------|-----------|
