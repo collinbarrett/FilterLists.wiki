@@ -1,3 +1,9 @@
 # [FilterListMaintainer.json](https://github.com/collinbarrett/FilterLists/blob/master/data/FilterListMaintainer.json)
 
-Under construction.
+FilterListMaintainer
+: The many-to-many relationship modeling FilterLists maintained by Maintainers
+
+| Property       | Description                                                                          | Required | Sorted By |
+|----------------|--------------------------------------------------------------------------------------|----------|-----------|
+| `filterListId` | `id` of [`FilterList`](https://github.com/collinbarrett/FilterLists/wiki/FilterList) | X        | Secondary |
+| `maintainerId` | `id` of [`Maintainer`](https://github.com/collinbarrett/FilterLists/wiki/Maintainer) | X        | Primary   |
