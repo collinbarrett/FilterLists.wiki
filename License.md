@@ -1,3 +1,12 @@
 # [License.json](https://github.com/collinbarrett/FilterLists/blob/master/data/License.json)
 
-Under construction.
+License
+: A legal document governing the use or redistribution of the FilterList
+
+| Property               | Description                | Required | Sorted By |
+|------------------------|----------------------------|----------|-----------|
+| `id`                   | Incrementing integer       | X        | Primary   |
+| `descriptionUrl`       | URL to information         |          |           |
+| `name`                 | Name                       | X        |           |
+| `permissiveAdaptation` | Is adaptation allowed?     | X        |           |
+| `permissiveCommercial` | Is commercial use allowed? | X        |           |
