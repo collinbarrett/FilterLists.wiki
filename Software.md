@@ -1,7 +1,7 @@
 # [Software.json](https://github.com/collinbarrett/FilterLists/blob/master/data/Software.json)
 
 Software
-: An application, browser extension, or other utility that consumes FilterLists to function
+: An application, browser extension, or other utility that consumes FilterLists
 
 | Property      | Description          | Required | Sorted By |
 |---------------|----------------------|----------|-----------|
