@@ -7,6 +7,6 @@ Maintainer
 |-----------------|---------------------------|----------|-----------|
 | `id`            | Incrementing integer      | X        | Primary   |
 | `emailAddress`  | Email address to contact  |          |           |
-| `homeUrl`       | URL of home page          |          |           |
+| `homeUrl`       | URL to home page          |          |           |
 | `name`          | Name                      | X        |           |
 | `twitterHandle` | Twitter handle            |          |           |
