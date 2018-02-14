@@ -1,7 +1,7 @@
 # [License.json](https://github.com/collinbarrett/FilterLists/blob/master/data/License.json)
 
 License
-: A legal document governing the use or redistribution of the FilterList
+: A legal document governing the use or redistribution of the [FilterList](https://github.com/collinbarrett/FilterLists/wiki/FilterList)
 
 | Property               | Description                | Required | Sorted By |
 |------------------------|----------------------------|----------|-----------|
