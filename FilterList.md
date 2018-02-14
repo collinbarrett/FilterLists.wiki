@@ -13,7 +13,7 @@
 | `issuesUrl`            | URL to GitHub Issues                                                                         |          |           |
 | `licenseId`            | `id` of [`license`](https://github.com/collinbarrett/FilterLists/wiki/License) (default `5`) | X        |           |
 | `name`                 | Name in title case                                                                           | X        |           |
-| `policyUrl`            | Policy/guidelines for types of rules                                                         |          |           |
+| `policyUrl`            | URL to project's Policy/guidelines for types of rules                                                         |          |           |
 | `publishedDate`        | Date of first publication (e.g. "2015-07-30T00:00:00")                                       |          |           |
 | `submissionUrl`        | URL to contact/submission web form                                                           |          |           |
 | `syntaxId`             | `id` of [`syntax`](https://github.com/collinbarrett/FilterLists/wiki/Syntax)                 |          |           |
