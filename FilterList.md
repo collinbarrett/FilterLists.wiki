@@ -1,18 +1,18 @@
-| Property               | Description                                                       | Required | Sorted By |
-|------------------------|-------------------------------------------------------------------|----------|-----------|
-| `id`                   | Incrementing integer                                              | X        | Primary   |
-| `description`          | Brief English description of list, preferably quoted from project |          |           |
-| `descriptionSourceUrl` | URL to `description` source if quoted                             |          |           |
-| `discontinuedDate`     | Date that maintainer declared project discontinued                |          |           |
-| `donateUrl`            | URL to donate to list                                             |          |           |
-| `emailAddress`         | Email address to contact list                                     |          |           |
-| `forumUrl`             | URL to list forum                                                 |          |           |
-| `homeUrl`              | URL to list home page                                             |          |           |
-| `issuesUrl`            | URL to GitHub Issues                                              |          |           |
-| `licenseId`            | `id` of list `license` (default to `5`)                           | X        |           |
-| `name`                 | List name (APA Title Case)                                        |          |           |
-| `policyUrl`            | Policy/guidelines for the types of rules it contains              |          |           |
-| `publishedDate`        | Date of first publication (format: "2015-07-30T00:00:00")         |          |           |
-| `submissionUrl`        | Submission form URL                                               |          |           |
-| `syntaxId`             | Syntax (uBlock Origin, Adblock Plus, hosts, etc.)                 |          |           |
-| `viewUrl`              | View/download URL (typically .txt file)                           |          |           |
+| Property               | Description                                                                                  | Required | Sorted By |
+|------------------------|----------------------------------------------------------------------------------------------|----------|-----------|
+| `id`                   | Incrementing integer                                                                         | X        | Primary   |
+| `description`          | Brief English description, preferably quoted from project                                    |          |           |
+| `descriptionSourceUrl` | URL to `description` source if quoted                                                        |          |           |
+| `discontinuedDate`     | Date maintainer declared project discontinued (e.g. "2015-07-30T00:00:00")                   |          |           |
+| `donateUrl`            | URL to donate                                                                                |          |           |
+| `emailAddress`         | Email address to contact                                                                     |          |           |
+| `forumUrl`             | URL to forum                                                                                 |          |           |
+| `homeUrl`              | URL to home page                                                                             |          |           |
+| `issuesUrl`            | URL to GitHub Issues                                                                         |          |           |
+| `licenseId`            | `id` of [`license`](https://github.com/collinbarrett/FilterLists/wiki/License) (default `5`) | X        |           |
+| `name`                 | Name in title case                                                                           | X        |           |
+| `policyUrl`            | Policy/guidelines for types of rules                                                         |          |           |
+| `publishedDate`        | Date of first publication (e.g. "2015-07-30T00:00:00")                                       |          |           |
+| `submissionUrl`        | URL to contact/submission web form                                                           |          |           |
+| `syntaxId`             | `id` of [`syntax`](https://github.com/collinbarrett/FilterLists/wiki/Syntax)                 |          |           |
+| `viewUrl`              | URL to view/download/subscribe                                                               | X        |           |
