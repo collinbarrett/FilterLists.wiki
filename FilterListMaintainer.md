@@ -1,7 +1,7 @@
 # [FilterListMaintainer.json](https://github.com/collinbarrett/FilterLists/blob/master/data/FilterListMaintainer.json)
 
 FilterListMaintainer
-: The many-to-many relationship modeling FilterLists maintained by Maintainers
+: The many-to-many relationship modeling [FilterLists](https://github.com/collinbarrett/FilterLists/wiki/FilterList) maintained by [Maintainers](https://github.com/collinbarrett/FilterLists/wiki/Maintainer)
 
 | Property       | Description                                                                          | Required | Sorted By |
 |----------------|--------------------------------------------------------------------------------------|----------|-----------|
