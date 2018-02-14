@@ -1,3 +1,9 @@
 # [SoftwareSyntax.json](https://github.com/collinbarrett/FilterLists/blob/master/data/SoftwareSyntax.json)
 
-Under construction.
+SoftwareSyntax
+: The many-to-many relationship modeling Syntaxes supported by Software
+
+| Property     | Description                                                                      | Required | Sorted By |
+|--------------|----------------------------------------------------------------------------------|----------|-----------|
+| `softwareId` | `id` of [`Software`](https://github.com/collinbarrett/FilterLists/wiki/Software) | X        | Secondary |
+| `syntaxId`   | `id` of [`Syntax`](https://github.com/collinbarrett/FilterLists/wiki/Syntax)     | X        | Primary   |
