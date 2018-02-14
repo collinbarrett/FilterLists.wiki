@@ -1,5 +1,5 @@
 Data Model
-* FilterList
+* [FilterList](https://github.com/collinbarrett/FilterLists/wiki/FilterList)
 * FilterListLanguage
 * FilterListMaintainer
 * Fork
