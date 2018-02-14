@@ -1,3 +1,5 @@
+# [FilterList.json](https://github.com/collinbarrett/FilterLists/blob/master/data/FilterList.json)
+
 | Property               | Description                                                                                  | Required | Sorted By |
 |------------------------|----------------------------------------------------------------------------------------------|----------|-----------|
 | `id`                   | Incrementing integer                                                                         | X        | Primary   |
