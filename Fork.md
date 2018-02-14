@@ -1,3 +1,9 @@
 # [Fork.json](https://github.com/collinbarrett/FilterLists/blob/master/data/Fork.json)
 
-Under construction.
+Fork
+: The many-to-many relationship modeling FilterLists derived from other FilterLists
+
+| Property               | Description                                                                                   | Required | Sorted By |
+|------------------------|-----------------------------------------------------------------------------------------------|----------|-----------|
+| `forkFilterListId`     | `id` of fork [`FilterList`](https://github.com/collinbarrett/FilterLists/wiki/FilterList)     | X        | Secondary |
+| `upstreamFilterListId` | `id` of upstream [`FilterList`](https://github.com/collinbarrett/FilterLists/wiki/FilterList) | X        | Primary   |
