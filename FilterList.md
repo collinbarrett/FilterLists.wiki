@@ -1,5 +1,8 @@
 # [FilterList.json](https://github.com/collinbarrett/FilterLists/blob/master/data/FilterList.json)
 
+FilterList
+: A text file containing a list of rules for blocking or manipulating data accessed over HTTP/HTTPS
+
 | Property               | Description                                                                                  | Required | Sorted By |
 |------------------------|----------------------------------------------------------------------------------------------|----------|-----------|
 | `id`                   | Incrementing integer                                                                         | X        | Primary   |
