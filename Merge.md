@@ -1,4 +1,5 @@
-# [Merge.json](https://github.com/collinbarrett/FilterLists/blob/master/data/Merge.json)
+Dataset
+: [Merge.json](https://github.com/collinbarrett/FilterLists/blob/master/data/Merge.json)
 
 Merge
 : The many-to-many relationship modeling [FilterLists](https://github.com/collinbarrett/FilterLists/wiki/FilterList) combining a collection of other [FilterLists](https://github.com/collinbarrett/FilterLists/wiki/FilterList)
