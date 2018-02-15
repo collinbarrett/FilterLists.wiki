@@ -1,4 +1,5 @@
-# [Software.json](https://github.com/collinbarrett/FilterLists/blob/master/data/Software.json)
+Dataset
+: [Software.json](https://github.com/collinbarrett/FilterLists/blob/master/data/Software.json)
 
 Software
 : An application, browser extension, or other utility that consumes [FilterLists](https://github.com/collinbarrett/FilterLists/wiki/FilterList)
