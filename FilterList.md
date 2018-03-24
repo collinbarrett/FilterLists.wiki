@@ -7,6 +7,7 @@ FilterList
 | Property               | Description                                                                                  | Required | Sorted By |
 |------------------------|----------------------------------------------------------------------------------------------|----------|-----------|
 | `id`                   | Incrementing integer                                                                         | X        | Primary   |
+| `chatUrl`              | URL to chat room                                                                             |          |           |
 | `description`          | Brief English description, preferably quoted from project                                    |          |           |
 | `descriptionSourceUrl` | URL to `description` source if quoted                                                        |          |           |
 | `discontinuedDate`     | Date maintainer declared project discontinued (e.g. "2015-07-30T00:00:00")                   |          |           |
