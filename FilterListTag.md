@@ -2,7 +2,7 @@ Dataset
 : [FilterListTag.json](https://github.com/collinbarrett/FilterLists/blob/master/data/FilterListTag.json)
 
 FilterListTag
-: The many-to-many relationship modeling [Tags](https://github.com/collinbarrett/FilterLists/wiki/Tag) targeted by [FilterLists](https://github.com/collinbarrett/FilterLists/wiki/FilterList)
+: The many-to-many relationship modeling [Tags](https://github.com/collinbarrett/FilterLists/wiki/Tag) applied to [FilterLists](https://github.com/collinbarrett/FilterLists/wiki/FilterList)
 
 | Property       | Description                                                                          | Required | Sorted By |
 |----------------|--------------------------------------------------------------------------------------|----------|-----------|
