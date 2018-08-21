@@ -2,6 +2,7 @@ Data Model
 * [FilterList](https://github.com/collinbarrett/FilterLists/wiki/FilterList)
 * [FilterListLanguage](https://github.com/collinbarrett/FilterLists/wiki/FilterListLanguage)
 * [FilterListMaintainer](https://github.com/collinbarrett/FilterLists/wiki/FilterListMaintainer)
+* [FilterListTag](https://github.com/collinbarrett/FilterLists/wiki/FilterListTag)
 * [Fork](https://github.com/collinbarrett/FilterLists/wiki/Fork)
 * [Language](https://github.com/collinbarrett/FilterLists/wiki/Language)
 * [License](https://github.com/collinbarrett/FilterLists/wiki/License)
@@ -10,3 +11,4 @@ Data Model
 * [Software](https://github.com/collinbarrett/FilterLists/wiki/Software)
 * [SoftwareSyntax](https://github.com/collinbarrett/FilterLists/wiki/SoftwareSyntax)
 * [Syntax](https://github.com/collinbarrett/FilterLists/wiki/Syntax)
+* [Tag](https://github.com/collinbarrett/FilterLists/wiki/Tag)
