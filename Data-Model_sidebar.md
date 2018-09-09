@@ -1,4 +1,5 @@
 Data Model
+* [Dependent](https://github.com/collinbarrett/FilterLists/wiki/Dependent)
 * [FilterList](https://github.com/collinbarrett/FilterLists/wiki/FilterList)
 * [FilterListLanguage](https://github.com/collinbarrett/FilterLists/wiki/FilterListLanguage)
 * [FilterListMaintainer](https://github.com/collinbarrett/FilterLists/wiki/FilterListMaintainer)
