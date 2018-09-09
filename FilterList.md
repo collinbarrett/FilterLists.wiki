@@ -23,3 +23,5 @@ FilterList
 | `submissionUrl`        | URL to contact/submission web form                                                           |          |           |
 | `syntaxId`             | `id` of [`syntax`](https://github.com/collinbarrett/FilterLists/wiki/Syntax)                 |          |           |
 | `viewUrl`              | URL to view/download/subscribe                                                               | X        |           |
+| `viewUrlMirror1`       | URL to high-quality mirror of `viewUrl` (not from Wayback Machine)                           |          |           |
+| `viewUrlMirror2`       | URL to high-quality mirror of `viewUrl` (not from Wayback Machine)                           |          |           |
