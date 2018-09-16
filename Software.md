@@ -3,6 +3,7 @@ Dataset
 
 Software
 : An application, browser extension, or other utility that consumes [FilterLists](https://github.com/collinbarrett/FilterLists/wiki/FilterList)
+
 | Property            | Description                                                                                 | Required | Sorted By |
 |---------------------|---------------------------------------------------------------------------------------------|----------|-----------|
 | `id`                | Incrementing integer                                                                        | X        | Primary   |
