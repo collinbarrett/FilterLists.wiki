@@ -12,7 +12,7 @@ Syntax
 
 Examples
 
-| Syntax Name | Example Rule |
+| Syntax Name | Example Rules |
 |-----------------------------------------|-----------------------------------------------------------------------------------|
 | Hosts (localhost) | `127.0.0.1 example.com`<br>`0.0.0.0 example.com` |
 | Domains | `example.com` |
