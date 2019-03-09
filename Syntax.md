@@ -14,7 +14,7 @@ Examples
 
 | Syntax Name | Example Rules |
 |-----------------------------------------|-----------------------------------------------------------------------------------|
-| Hosts (localhost) | `127.0.0.1 example.com`<br>`0.0.0.0 example.com` |
+| Hosts (localhost) | `127.0.0.1 example.com`<br>`0.0.0.0 example.com`<br>`::1 example.com` |
 | Domains | `example.com` |
 | Adblock Plus | `example.com##.example`<br>`\|\|example.com^` |
 | uBlock Origin Regular | `example.com##div:has(example)`<br>`example.com##.example:style(height: 0px !important)` |
@@ -31,4 +31,5 @@ Examples
 | uBlock Origin scriptlet injection | `example.com##+js(abort-current-inline-script.js, Example)` |
 | Privoxy action file | `.example.com` |
 | dnsmasq domains list | `address=/example.com/127.0.0.1` |
+| Little Snitch subscription-style rules | <pre>{<br> "action": "allow",<br> "process": "any",<br> "remote-hosts": "example.com"<br>},<pre> |
 | uBlock Origin !#include-tag compilation | `!#include ExampleList.txt` |
