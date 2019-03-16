@@ -33,3 +33,7 @@ Examples
 | dnsmasq domains list | `address=/example.com/127.0.0.1` |
 | Little Snitch subscription-style rules | <pre>{<br> "action": "allow",<br> "process": "any",<br> "remote-hosts": "example.com"<br>},<pre> |
 | uBlock Origin !#include-tag compilation | `!#include ExampleList.txt` |
+| Unix-format hosts.deny file | <pre>ALL: 123.45.67.89<br>ALL: example.com<pre> |
+| RPZ | `example.com CNAME .` |
+| BIND | `zone "example.com" { type master; notify no; file "null.zone.file"; };` |
+| Unbound | `local-zone: "example.com" redirect`<br>`local-data: "example.com A 0.0.0.0"` |
