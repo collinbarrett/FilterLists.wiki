@@ -37,3 +37,4 @@ Examples
 | RPZ | `example.com CNAME .` |
 | BIND | `zone "example.com" { type master; notify no; file "null.zone.file"; };` |
 | Unbound | `local-zone: "example.com" redirect`<br>`local-data: "example.com A 0.0.0.0"` |
+| Windows command line script | `echo 0.0.0.0 example.com >> %hostspath%`
