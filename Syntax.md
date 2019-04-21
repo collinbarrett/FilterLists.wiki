@@ -16,7 +16,8 @@ Examples
 |-----------------------------------------|-----------------------------------------------------------------------------------|
 | Hosts (localhost) | `127.0.0.1 example.com`<br>`0.0.0.0 example.com`<br>`::1 example.com` |
 | Domains | `example.com` |
-| Adblock Plus | `example.com##.example`<br>`\|\|example.com^` |
+| Adblock Plus | `example.com##.example` |
+| Adblocker-syntax domains | `\|\|example.com^` |
 | uBlock Origin Regular | `example.com##div:has(example)`<br>`example.com##.example:style(height: 0px !important)` |
 | AdGuard | `example.com#$#.example { height: 0px !important }` |
 | uMatrix / uBlock Origin Dynamic | `_ example.com script` |
