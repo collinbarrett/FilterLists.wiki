@@ -7,6 +7,7 @@ FilterList
 | Property               | Description                                                                                  | Required | Sorted By | Auto-Updated        |
 |------------------------|----------------------------------------------------------------------------------------------|----------|-----------|---------------------|
 | `id`                   | Incrementing integer                                                                         | X        | Primary   |                     |
+| `isDeleted`            | If the list is soft deleted (boolean: true/false)                                            |          |           |                     |
 | `chatUrl`              | URL to chat room                                                                             |          |           |                     |
 | `description`          | Brief English description, preferably quoted from project                                    |          |           |                     |
 | `descriptionSourceUrl` | URL to `description` source if quoted                                                        |          |           |                     |
