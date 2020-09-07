@@ -1,5 +1,5 @@
 Dataset
-: [FilterListTag.json](https://github.com/collinbarrett/FilterLists/blob/master/services/directory/data/FilterListTag.json)
+: [FilterListViewUrl.json](https://github.com/collinbarrett/FilterLists/blob/master/services/directory/data/FilterListViewUrl.json)
 
 FilterListTag
 : The many-to-many relationship modeling [Tags](https://github.com/collinbarrett/FilterLists/wiki/Tag) applied to [FilterLists](https://github.com/collinbarrett/FilterLists/wiki/FilterList)
@@ -7,4 +7,7 @@ FilterListTag
 | Property       | Description                                                                          | Required | Sorted By |
 |----------------|--------------------------------------------------------------------------------------|----------|-----------|
 | `filterListId` | `id` of [`FilterList`](https://github.com/collinbarrett/FilterLists/wiki/FilterList) | X        | Primary   |
-| `tagId`        | `id` of [`Tag`](https://github.com/collinbarrett/FilterLists/wiki/Tag)               | X        | Secondary |
+| `id`           | Incrementing integer                                                                 | X        |           |
+| `primariness`  | How primary the viewUrl is to the FilterList (null or 1 is original, 2+ is a mirror) |          | Tertiary  |
+| `segmentNumber`| The segment number of the viewUrl for the FilterList (for multi-part lists)          |          | Secondary |
+| `url`          | The URL                                                                              | X        |           |
