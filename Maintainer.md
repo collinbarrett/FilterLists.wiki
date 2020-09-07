@@ -6,8 +6,8 @@ Maintainer
 
 | Property        | Description              | Required | Sorted By |
 |-----------------|--------------------------|----------|-----------|
-| `id`            | Incrementing integer     | X        | Primary   |
 | `emailAddress`  | Email address to contact |          |           |
+| `id`            | Incrementing integer     | X        | Primary   |
 | `name`          | Name                     | X        |           |
 | `twitterHandle` | Twitter handle           |          |           |
 | `url`           | URL to home page         |          |           |
