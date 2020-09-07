@@ -1,8 +1,8 @@
 Dataset
 : [FilterListViewUrl.json](https://github.com/collinbarrett/FilterLists/blob/master/services/directory/data/FilterListViewUrl.json)
 
-FilterListTag
-: The many-to-many relationship modeling [Tags](https://github.com/collinbarrett/FilterLists/wiki/Tag) applied to [FilterLists](https://github.com/collinbarrett/FilterLists/wiki/FilterList)
+FilterListViewUrl
+: A URL at where the [FilterList](https://github.com/collinbarrett/FilterLists/wiki/FilterList) segment is hosted.
 
 | Property       | Description                                                                          | Required | Sorted By |
 |----------------|--------------------------------------------------------------------------------------|----------|-----------|
