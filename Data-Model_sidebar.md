@@ -5,6 +5,7 @@ Data Model
 * [FilterListMaintainer](https://github.com/collinbarrett/FilterLists/wiki/FilterListMaintainer)
 * [FilterListSyntax](https://github.com/collinbarrett/FilterLists/wiki/FilterListSyntax)
 * [FilterListTag](https://github.com/collinbarrett/FilterLists/wiki/FilterListTag)
+* [FilterListViewUrl](https://github.com/collinbarrett/FilterLists/wiki/FilterListViewUrl)
 * [Fork](https://github.com/collinbarrett/FilterLists/wiki/Fork)
 * [Language](https://github.com/collinbarrett/FilterLists/wiki/Language)
 * [License](https://github.com/collinbarrett/FilterLists/wiki/License)
