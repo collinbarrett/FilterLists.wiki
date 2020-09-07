@@ -6,7 +6,7 @@ Software
 
 | Property            | Description                                                                      | Required | Sorted By |
 |---------------------|----------------------------------------------------------------------------------|----------|-----------|
-| `description`       | A brief English description of the software                                      |          |           |
+| `description`       | Brief English description of the software                                      |          |           |
 | `downloadUrl`       | URL to download                                                                  |          |           |
 | `homeUrl`           | URL to home page                                                                 |          |           |
 | `id`                | Incrementing integer                                                             | X        | Primary   |
