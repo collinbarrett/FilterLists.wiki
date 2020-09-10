@@ -1,5 +1,5 @@
 Dataset
-: [FilterListTag.json](https://github.com/collinbarrett/FilterLists/blob/master/services/directory/data/FilterListTag.json)
+: [FilterListTag.json](https://github.com/collinbarrett/FilterLists/blob/master/services/Directory/data/FilterListTag.json)
 
 FilterListTag
 : The many-to-many relationship modeling [Tags](https://github.com/collinbarrett/FilterLists/wiki/Tag) applied to [FilterLists](https://github.com/collinbarrett/FilterLists/wiki/FilterList)
