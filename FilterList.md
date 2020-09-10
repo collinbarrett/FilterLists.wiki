@@ -1,5 +1,5 @@
 Dataset
-: [FilterList.json](https://github.com/collinbarrett/FilterLists/blob/master/services/directory/data/FilterList.json)
+: [FilterList.json](https://github.com/collinbarrett/FilterLists/blob/master/services/Directory/data/FilterList.json)
 
 FilterList
 : A text file containing a list of rules for blocking or manipulating internet traffic
