@@ -1,5 +1,5 @@
 Dataset
-: [Language.json](https://github.com/collinbarrett/FilterLists/blob/master/services/directory/data/Language.json)
+: [Language.json](https://github.com/collinbarrett/FilterLists/blob/master/services/Directory/data/Language.json)
 
 Language
 : A written form of communication used by sites targeted by a [FilterList](https://github.com/collinbarrett/FilterLists/wiki/FilterList)
