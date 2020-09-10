@@ -1,5 +1,5 @@
 Dataset
-: [Tag.json](https://github.com/collinbarrett/FilterLists/blob/master/services/directory/data/Tag.json)
+: [Tag.json](https://github.com/collinbarrett/FilterLists/blob/master/services/Directory/data/Tag.json)
 
 Tag
 : A generic taxonomy applied to a [FilterList](https://github.com/collinbarrett/FilterLists/wiki/FilterList) to provide information about its contents and/or purpose
