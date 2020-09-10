@@ -1,5 +1,5 @@
 Dataset
-: [FilterListViewUrl.json](https://github.com/collinbarrett/FilterLists/blob/master/services/directory/data/FilterListViewUrl.json)
+: [FilterListViewUrl.json](https://github.com/collinbarrett/FilterLists/blob/master/services/Directory/data/FilterListViewUrl.json)
 
 FilterListViewUrl
 : A URL where the [FilterList](https://github.com/collinbarrett/FilterLists/wiki/FilterList) segment is hosted.
