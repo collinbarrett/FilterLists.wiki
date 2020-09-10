@@ -1,5 +1,5 @@
 Dataset
-: [Dependent.json](https://github.com/collinbarrett/FilterLists/blob/master/services/directory/data/Dependent.json)
+: [Dependent.json](https://github.com/collinbarrett/FilterLists/blob/master/services/Directory/data/Dependent.json)
 
 Dependent
 : The many-to-many relationship modeling [FilterLists](https://github.com/collinbarrett/FilterLists/wiki/FilterList) dependent on other [FilterLists](https://github.com/collinbarrett/FilterLists/wiki/FilterList)
