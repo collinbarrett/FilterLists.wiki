@@ -1,5 +1,5 @@
 Dataset
-: [Maintainer.json](https://github.com/collinbarrett/FilterLists/blob/master/services/directory/data/Maintainer.json)
+: [Maintainer.json](https://github.com/collinbarrett/FilterLists/blob/master/services/Directory/data/Maintainer.json)
 
 Maintainer
 : An individual, group, or organization who maintains one or more [FilterLists](https://github.com/collinbarrett/FilterLists/wiki/FilterList)
