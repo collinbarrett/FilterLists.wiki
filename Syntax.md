@@ -1,5 +1,5 @@
 Dataset
-: [Syntax.json](https://github.com/collinbarrett/FilterLists/blob/master/services/directory/data/Syntax.json)
+: [Syntax.json](https://github.com/collinbarrett/FilterLists/blob/master/services/Directory/data/Syntax.json)
 
 Syntax
 : A named set of rules that govern the format of a [FilterList](https://github.com/collinbarrett/FilterLists/wiki/FilterList)
