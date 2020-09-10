@@ -1,5 +1,5 @@
 Dataset
-: [FilterListMaintainer.json](https://github.com/collinbarrett/FilterLists/blob/master/services/directory/data/FilterListMaintainer.json)
+: [FilterListMaintainer.json](https://github.com/collinbarrett/FilterLists/blob/master/services/Directory/data/FilterListMaintainer.json)
 
 FilterListMaintainer
 : The many-to-many relationship modeling [FilterLists](https://github.com/collinbarrett/FilterLists/wiki/FilterList) maintained by [Maintainers](https://github.com/collinbarrett/FilterLists/wiki/Maintainer)
