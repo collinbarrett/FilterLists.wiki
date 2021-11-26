@@ -6,6 +6,6 @@ Language
 
 | Property    | Description             | Required | Sorted By |
 |-------------|-------------------------|----------|-----------|
-| `id`        |                         | X        | Primary   |
+| `id`        | Incrementing integer    | X        | Primary   |
 | `iso6391`   | ISO 639-1 abbreviation  | X        |           |
 | `name`      | Name                    | X        |           |
