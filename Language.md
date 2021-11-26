@@ -6,5 +6,6 @@ Language
 
 | Property    | Description             | Required | Sorted By |
 |-------------|-------------------------|----------|-----------|
-| `iso6391`   | ISO 639-1 abbreviation  | X        | Primary   |
+| `id`        |                         | X        | Primary   |
+| `iso6391`   | ISO 639-1 abbreviation  | X        |           |
 | `name`      | Name                    | X        |           |
