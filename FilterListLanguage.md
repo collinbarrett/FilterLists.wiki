@@ -7,4 +7,4 @@ FilterListLanguage
 | Property       | Description                                                                          | Required | Sorted By |
 |----------------|--------------------------------------------------------------------------------------|----------|-----------|
 | `filterListId` | `id` of [`FilterList`](https://github.com/collinbarrett/FilterLists/wiki/FilterList) | X        | Primary   |
-| `iso6391`      | `iso6391` of [`Language`](https://github.com/collinbarrett/FilterLists/wiki/Language)| X        | Secondary |
+| `languageId`   | `id` of [`Language`](https://github.com/collinbarrett/FilterLists/wiki/Language)     | X        | Secondary |
