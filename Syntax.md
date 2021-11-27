@@ -4,12 +4,12 @@ Dataset
 Syntax
 : A named set of rules that govern the format of a [FilterList](https://github.com/collinbarrett/FilterLists/wiki/FilterList)
 
-| Property        | Description          | Required | Sorted By |
-|-----------------|----------------------|----------|-----------|
-| `description` | Brief English description of the syntax    |          |           |
-| `id`            | Incrementing integer | X        | Primary   |
-| `name`          | Name                 | X        |           |
-| `url` | URL to definition    |          |           |
+| Property        | Description          | Required | Unique | Sorted By |
+|-----------------|----------------------|----------|--------|-----------|
+| `description`   | Brief English description of the syntax    |        |          |           |
+| `id`            | Incrementing integer | X        | X      | Primary   |
+| `name`          | Name                 | X        | X      |           |
+| `url`           | URL to definition    |          |        |           |
 
 Examples
 
