@@ -11,4 +11,4 @@ License
 | `permitsCommercialUse` | Is commercial use allowed? |          |           |
 | `permitsDistribution`  | Is distribution allowed?   |          |           |
 | `permitsModification`  | Is modification allowed?   |          |           |
-| `url`                  | URL to information         |          |           |
+| `url`                  | Home page URL              |          |           |
