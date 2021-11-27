@@ -4,11 +4,11 @@ Dataset
 License
 : A legal document governing the use or redistribution of a [FilterList](https://github.com/collinbarrett/FilterLists/wiki/FilterList)
 
-| Property               | Description                | Required | Sorted By |
-|------------------------|----------------------------|----------|-----------|
-| `id`                   | Incrementing integer       | X        | Primary   |
-| `name`                 | Name                       | X        |           |
-| `permitsCommercialUse` | Is commercial use allowed? |          |           |
-| `permitsDistribution`  | Is distribution allowed?   |          |           |
-| `permitsModification`  | Is modification allowed?   |          |           |
-| `url`                  | Home page URL              |          |           |
+| Property               | Description                | Required | Unique | Sorted By |
+|------------------------|----------------------------|----------|--------|-----------|
+| `id`                   | Incrementing integer       | X        | X      | Primary   |
+| `name`                 | Name                       | X        | X      |           |
+| `permitsCommercialUse` | Is commercial use allowed? | X        |        |           |
+| `permitsDistribution`  | Is distribution allowed?   | X        |        |           |
+| `permitsModification`  | Is modification allowed?   | X        |        |           |
+| `url`                  | Home page URL              |          |        |           |
