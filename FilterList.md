@@ -6,16 +6,16 @@ FilterList
 
 | Property               | Description                                                                                  | Required | Unique | Sorted By |
 |------------------------|----------------------------------------------------------------------------------------------|----------|--------|-----------|
-| `chatUrl`              | URL to chat room                                                                             |          |        |           |
+| `chatUrl`              | URL of chat room                                                                             |          |        |           |
 | `description`          | Brief description in English (preferably quoted from the project)                            |          |        |           |
-| `donateUrl`            | URL to donate                                                                                |          |        |           |
+| `donateUrl`            | URL of donate                                                                                |          |        |           |
 | `emailAddress`         | Email address to contact                                                                     |          |        |           |
-| `forumUrl`             | URL to forum                                                                                 |          |        |           |
-| `homeUrl`              | URL to home page                                                                             |          |        |           |
+| `forumUrl`             | URL of forum                                                                                 |          |        |           |
+| `homeUrl`              | URL of home page                                                                             |          |        |           |
 | `id`                   | Incrementing integer                                                                         | X        | X      | Primary   |
-| `issuesUrl`            | URL to GitHub Issues                                                                         |          |        |           |
+| `issuesUrl`            | URL of GitHub Issues                                                                         |          |        |           |
 | `licenseId`            | `id` of [`license`](https://github.com/collinbarrett/FilterLists/wiki/License) under which it is released | X (defaults to `5`)       |           |
 | `name`                 | Name in title case                                                                           | X        | X      |           |
-| `onionUrl`             | URL to project's TOR/onion home page                                                         |          |        |           |
-| `policyUrl`            | URL to project's policy/guidelines for types of rules                                        |          |        |           |
-| `submissionUrl`        | URL to contact/submission web form                                                           |          |        |           |
+| `onionUrl`             | URL of project's Tor / Onion page                                                            |          |        |           |
+| `policyUrl`            | URL of project's policy/guidelines for types of rules                                        |          |        |           |
+| `submissionUrl`        | URL of contact/submission web form                                                           |          |        |           |
