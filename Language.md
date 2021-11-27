@@ -7,5 +7,5 @@ Language
 | Property    | Description             | Required | Sorted By |
 |-------------|-------------------------|----------|-----------|
 | `id`        | Incrementing integer    | X        | Primary   |
-| `iso6391`   | ISO 639-1 abbreviation  | X        |           |
-| `name`      | Name                    | X        |           |
+| `iso6391`   | ISO 639-1 code          | X        |           |
+| `name`      | ISO name                | X        |           |
