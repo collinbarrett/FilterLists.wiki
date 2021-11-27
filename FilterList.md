@@ -7,7 +7,7 @@ FilterList
 | Property               | Description                                                                                  | Required | Unique | Sorted By |
 |------------------------|----------------------------------------------------------------------------------------------|----------|--------|-----------|
 | `chatUrl`              | URL to chat room                                                                             |          |        |           |
-| `description`          | Brief English description, preferably quoted from project                                    |          |        |           |
+| `description`          | Brief description in English (preferably quoted from the project)                            |          |        |           |
 | `donateUrl`            | URL to donate                                                                                |          |        |           |
 | `emailAddress`         | Email address to contact                                                                     |          |        |           |
 | `forumUrl`             | URL to forum                                                                                 |          |        |           |
