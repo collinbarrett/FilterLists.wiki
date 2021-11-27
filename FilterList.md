@@ -14,7 +14,7 @@ FilterList
 | `homeUrl`              | URL to home page                                                                             |          |        |           |
 | `id`                   | Incrementing integer                                                                         | X        | X      | Primary   |
 | `issuesUrl`            | URL to GitHub Issues                                                                         |          |        |           |
-| `licenseId`            | `id` of [`license`](https://github.com/collinbarrett/FilterLists/wiki/License)               | X (defaults to `5`)       |           |
+| `licenseId`            | `id` of [`license`](https://github.com/collinbarrett/FilterLists/wiki/License) under which it is released | X (defaults to `5`)       |           |
 | `name`                 | Name in title case                                                                           | X        | X      |           |
 | `onionUrl`             | URL to project's TOR/onion home page                                                         |          |        |           |
 | `policyUrl`            | URL to project's policy/guidelines for types of rules                                        |          |        |           |
